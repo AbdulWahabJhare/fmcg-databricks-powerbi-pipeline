@@ -19,10 +19,10 @@ The Gold analytical layer connects directly to Power BI to deliver interactive e
 Fast-Moving Consumer Goods (FMCG) distribution networks handle high-volume, multi-source daily transactions across fragmented retail and e-commerce platforms.
 
 ### Key Engineering & Analytical Goals:
-- **Resilient Batch Ingestion:** Ingest multi-format CSV order batches from AWS S3 landing zones without schema locks or ingestion failures.
-- **Automated Data Quality & Normalization:** Clean corrupted IDs, sanitize multi-variant date strings, and deduplicate records before warehouse staging.
-- **Monthly Granularity Reconciliation:** Handle daily micro-batches from subsidiaries while reconciling full month-to-date sales quantities in the parent enterprise fact table to prevent undercounting.
-- **Executive Visibility:** Provide C-suite stakeholders with instant visibility into Gross Sales, Volume, Channel Splits, and Customer/Market rankings.
+* **Resilient Batch Ingestion:** Ingest multi-format CSV order batches from AWS S3 landing zones without schema locks or ingestion failures.
+* **Automated Data Quality & Normalization:** Clean corrupted IDs, sanitize multi-variant date strings, and deduplicate records before warehouse staging.
+* **Monthly Granularity Reconciliation:** Handle daily micro-batches from subsidiaries while reconciling full month-to-date sales quantities in the parent enterprise fact table to prevent undercounting.
+* **Executive Visibility:** Provide C-suite stakeholders with instant visibility into Gross Sales, Volume, Channel Splits, and Customer/Market rankings.
 
 ---
 
